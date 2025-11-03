@@ -1,0 +1,148 @@
+{
+  "lastUpdated": "Tue Jan 11 2022 19:01:49 GMT+0000 (Coordinated Universal Time)",
+  "projectName": "nr1-session-timeline",
+  "projectUrl": "https://github.com/newrelic-experimental/nr1-session-timeline",
+  "includeOptDeps": false,
+  "includeDev": true,
+  "dependencies": {
+    "dayjs@1.10.7": {
+      "name": "dayjs",
+      "version": "1.10.7",
+      "range": "^1.10.7",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/iamkun/dayjs",
+      "versionedRepoUrl": "https://github.com/iamkun/dayjs/tree/v1.10.7",
+      "licenseFile": "node_modules/dayjs/LICENSE",
+      "licenseUrl": "https://github.com/iamkun/dayjs/blob/v1.10.7/LICENSE",
+      "licenseTextSource": "file",
+      "publisher": "iamkun"
+    },
+    "jsonpointer@5.0.0": {
+      "name": "jsonpointer",
+      "version": "5.0.0",
+      "range": "^5.0.0",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/janl/node-jsonpointer",
+      "versionedRepoUrl": "https://github.com/janl/node-jsonpointer/tree/v5.0.0",
+      "licenseFile": "node_modules/jsonpointer/LICENSE.md",
+      "licenseUrl": "https://github.com/janl/node-jsonpointer/blob/v5.0.0/LICENSE.md",
+      "licenseTextSource": "file",
+      "publisher": "Jan Lehnardt",
+      "email": "jan@apache.org"
+    },
+    "lodash.clonedeep@4.5.0": {
+      "name": "lodash.clonedeep",
+      "version": "4.5.0",
+      "range": "^4.5.0",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/lodash/lodash",
+      "versionedRepoUrl": "https://github.com/lodash/lodash/tree/v4.5.0",
+      "licenseFile": "node_modules/lodash.clonedeep/LICENSE",
+      "licenseUrl": "https://github.com/lodash/lodash/blob/v4.5.0/LICENSE",
+      "licenseTextSource": "file",
+      "publisher": "John-David Dalton",
+      "email": "john.david.dalton@gmail.com",
+      "url": "http://allyoucanleet.com/"
+    },
+    "lodash.sortby@4.7.0": {
+      "name": "lodash.sortby",
+      "version": "4.7.0",
+      "range": "^4.7.0",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/lodash/lodash",
+      "versionedRepoUrl": "https://github.com/lodash/lodash/tree/v4.7.0",
+      "licenseFile": "node_modules/lodash.sortby/LICENSE",
+      "licenseUrl": "https://github.com/lodash/lodash/blob/v4.7.0/LICENSE",
+      "licenseTextSource": "file",
+      "publisher": "John-David Dalton",
+      "email": "john.david.dalton@gmail.com",
+      "url": "http://allyoucanleet.com/"
+    },
+    "lodash.startcase@4.4.0": {
+      "name": "lodash.startcase",
+      "version": "4.4.0",
+      "range": "^4.4.0",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/lodash/lodash",
+      "versionedRepoUrl": "https://github.com/lodash/lodash/tree/v4.4.0",
+      "licenseFile": "node_modules/lodash.startcase/LICENSE",
+      "licenseUrl": "https://github.com/lodash/lodash/blob/v4.4.0/LICENSE",
+      "licenseTextSource": "file",
+      "publisher": "John-David Dalton",
+      "email": "john.david.dalton@gmail.com",
+      "url": "http://allyoucanleet.com/"
+    },
+    "prop-types@15.8.0": {
+      "name": "prop-types",
+      "version": "15.8.0",
+      "range": "^15.6.2",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/facebook/prop-types",
+      "versionedRepoUrl": "https://github.com/facebook/prop-types/tree/v15.8.0",
+      "licenseFile": "node_modules/prop-types/LICENSE",
+      "licenseUrl": "https://github.com/facebook/prop-types/blob/v15.8.0/LICENSE",
+      "licenseTextSource": "file"
+    }
+  },
+  "devDependencies": {
+    "@newrelic/eslint-plugin-newrelic@0.3.1": {
+      "name": "@newrelic/eslint-plugin-newrelic",
+      "version": "0.3.1",
+      "range": "^0.3.0",
+      "licenses": "Apache-2.0",
+      "repoUrl": "https://github.com/NewRelic/eslint-plugin-newrelic",
+      "versionedRepoUrl": "https://github.com/NewRelic/eslint-plugin-newrelic/tree/v0.3.1",
+      "licenseFile": "node_modules/@newrelic/eslint-plugin-newrelic/LICENSE",
+      "licenseUrl": "https://github.com/NewRelic/eslint-plugin-newrelic/blob/v0.3.1/LICENSE",
+      "licenseTextSource": "file",
+      "publisher": "New Relic"
+    },
+    "eslint@6.8.0": {
+      "name": "eslint",
+      "version": "6.8.0",
+      "range": "^6.4.0",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/eslint/eslint",
+      "versionedRepoUrl": "https://github.com/eslint/eslint/tree/v6.8.0",
+      "licenseFile": "node_modules/eslint/LICENSE",
+      "licenseUrl": "https://github.com/eslint/eslint/blob/v6.8.0/LICENSE",
+      "licenseTextSource": "file",
+      "publisher": "Nicholas C. Zakas",
+      "email": "nicholas+npm@nczconsulting.com"
+    },
+    "prettier@1.19.1": {
+      "name": "prettier",
+      "version": "1.19.1",
+      "range": "^1.18.2",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/prettier/prettier",
+      "versionedRepoUrl": "https://github.com/prettier/prettier/tree/v1.19.1",
+      "licenseFile": "node_modules/prettier/LICENSE",
+      "licenseUrl": "https://github.com/prettier/prettier/blob/v1.19.1/LICENSE",
+      "licenseTextSource": "file",
+      "publisher": "James Long"
+    },
+    "react-dom@16.14.0": {
+      "name": "react-dom",
+      "version": "16.14.0",
+      "range": "^16.6.3",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/facebook/react",
+      "versionedRepoUrl": "https://github.com/facebook/react/tree/v16.14.0",
+      "licenseFile": "node_modules/react-dom/LICENSE",
+      "licenseUrl": "https://github.com/facebook/react/blob/v16.14.0/LICENSE",
+      "licenseTextSource": "file"
+    },
+    "react@16.14.0": {
+      "name": "react",
+      "version": "16.14.0",
+      "range": "^16.6.3",
+      "licenses": "MIT",
+      "repoUrl": "https://github.com/facebook/react",
+      "versionedRepoUrl": "https://github.com/facebook/react/tree/v16.14.0",
+      "licenseFile": "node_modules/react/LICENSE",
+      "licenseUrl": "https://github.com/facebook/react/blob/v16.14.0/LICENSE",
+      "licenseTextSource": "file"
+    }
+  }
+}

@@ -1,0 +1,202 @@
+export default [
+  {
+    type: 'BROWSER',
+    searchAttribute: '',
+    rootEvent: 'PageView',
+    groupingAttribute: 'session',
+    linkingAttribute: '',
+    timelineEventTypes: [
+      { name: 'PageView', selected: true },
+      { name: 'BrowserInteraction', selected: true },
+      { name: 'AjaxRequest', selected: true },
+      { name: 'JavaScriptError', selected: true },
+      { name: 'UserAction', selected: true },
+      { name: 'PageViewTiming', selected: true },
+      { name: 'PageAction', selected: false },
+      { name: 'BrowserTiming', selected: false },
+      { name: 'Log', selected: false },
+    ],
+    eventTitleAttributes: [
+      {
+        name: 'PageView',
+        primary: 'pageUrl',
+        secondary: '',
+        truncateStart: true,
+      },
+      {
+        name: 'BrowserInteraction',
+        primary: 'actionText',
+        secondary: 'browserInteractionName',
+        truncateStart: true,
+      },
+      {
+        name: 'AjaxRequest',
+        primary: 'requestUrl',
+        secondary: '',
+        truncateStart: true,
+      },
+      {
+        name: 'JavaScriptError',
+        primary: 'errorMessage',
+        secondary: 'errorClass',
+        truncateStart: false,
+      },
+      {
+        name: 'UserAction',
+        primary: 'action',
+        secondary: '',
+        truncateStart: true,
+      },
+      {
+        name: 'PageViewTiming',
+        primary: 'timingName',
+        secondary: '',
+        truncateStart: true,
+      },
+    ],
+    eventThresholds: [
+      {
+        eventType: 'PageViewTiming',
+        thresholds: [
+          {
+            attribute: 'largestContentfulPaint',
+            threshold: 4,
+            categoryAttribute: 'timingName',
+            categoryValue: 'largestContentfulPaint',
+          },
+          {
+            attribute: 'interactionToNextPaint',
+            threshold: 0.5,
+            categoryAttribute: 'timingName',
+            categoryValue: 'interactionToNextPaint',
+          },
+          {
+            attribute: 'cumulativeLayoutShift',
+            threshold: 0.25,
+            categoryAttribute: 'timingName',
+            categoryValue: 'cumulativeLayoutShift',
+          },
+        ],
+      },
+      {
+        eventType: 'AjaxRequest',
+        thresholds: [
+          {
+            attribute: 'httpResponseCode',
+            threshold: 399,
+            categoryAttribute: '',
+            categoryValue: '',
+          },
+          {
+            attribute: 'timeToLastCallbackEnd',
+            threshold: 1,
+            categoryAttribute: '',
+            categoryValue: '',
+          },
+          {
+            attribute: 'timeToLoadEventStart',
+            threshold: 1,
+            categoryAttribute: '',
+            categoryValue: '',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    type: 'MOBILE',
+    searchAttribute: '',
+    rootEvent: 'Mobile',
+    groupingAttribute: 'sessionId',
+    linkingAttribute: '',
+    timelineEventTypes: [
+      { name: 'Mobile', selected: true },
+      { name: 'MobileSession', selected: true },
+      { name: 'MobileBreadcrumb', selected: true },
+      { name: 'MobileCrash', selected: true },
+      { name: 'MobileRequest', selected: true },
+      { name: 'MobileRequestError', selected: true },
+      { name: 'MobileHandledException', selected: true },
+      { name: 'MobileApplicationExit', selected: true},
+      { name: 'PageView', selected: false },
+      { name: 'BrowserInteraction', selected: false },
+      { name: 'AjaxRequest', selected: false },
+      { name: 'JavaScriptError', selected: false },
+      { name: 'UserAction', selected: false },
+      { name: 'PageViewTiming', selected: false },
+      { name: 'PageAction', selected: false },
+      { name: 'BrowserTiming', selected: false },
+      { name: 'Log', selected: false },
+      { name: 'MobileCustomAttribute', selected: false },
+    ],
+    eventTitleAttributes: [
+      {
+        name: 'Mobile',
+        primary: 'name',
+        secondary: 'deviceManufacturer',
+        truncateStart: true,
+      },
+      {
+        name: 'MobileSession',
+        primary: 'category',
+        secondary: '',
+        truncateStart: false,
+      },
+      {
+        name: 'MobileBreadcrumb',
+        primary: 'name',
+        secondary: '',
+        truncateStart: true,
+      },
+      {
+        name: 'MobileCrash',
+        primary: 'crashMessage',
+        secondary: 'crashLocation',
+        truncateStart: true,
+      },
+      {
+        name: 'MobileRequest',
+        primary: 'requestUrl',
+        secondary: 'requestPath',
+        truncateStart: true,
+      },
+      {
+        name: 'MobileRequestError',
+        primary: 'networkError',
+        secondary: 'requestUrl',
+        truncateStart: true,
+      },
+      {
+        name: 'MobileHandledException',
+        primary: 'exceptionMessage',
+        secondary: 'exceptionName',
+        truncateStart: true,
+      },
+      {
+        name: 'MobileApplicationExit',
+        primary: 'description',
+        secondary: '',
+        truncateStart: true,
+      },
+    ],
+    eventThresholds: [
+      {
+        eventType: 'MobileRequest',
+        thresholds: [
+          {
+            attribute: 'statusCode',
+            threshold: 399,
+            categoryAttribute: '',
+            categoryValue: '',
+          },
+          {
+            attribute: 'responseTime',
+            threshold: 1,
+            categoryAttribute: '',
+            categoryValue: '',
+          }
+        ],
+      },
+    ],
+  },
+]
